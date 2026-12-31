@@ -1,75 +1,55 @@
-![gluten_robotx](https://github.com/obotx/open-source-robotics/assets/168444623/459bbd07-60bb-4f64-9e7e-851b94eba2c6)
+# ObotX open-source robotics
 
-[Robotic DYI arm](https://github.com/obotx/diy-robot-arm)
+[![Site](https://img.shields.io/badge/site-obotx.github.io-0F57FB)](https://obotx.github.io/)
+[![ObotX](https://img.shields.io/badge/ObotX-obotx.com-1244C4)](https://obotx.com)
+[![DIY robot arm](https://img.shields.io/badge/build-DIY_robot_arm-03ED96)](https://github.com/obotx/open-source-diy-robot-arm)
 
-## Estimated cost: $3 999
-- versus about $350 000 of actual constructions
-- globally patented construction
-- easy to assemble for everyone
-- innovative AI software
-- human like capability:
+![ObotX mobile manipulator: a wheeled base, a vertical column and a linear arm with a gripper](images/mobile-manipulator.jpg)
 
-https://github.com/obotx/open-source-robotics/assets/168444623/599c86bd-4fc9-4af4-8a29-0fe06c1e3da2
+ObotX builds an open, modular robot platform for physical manipulation experiments, algorithm development and technical education. This repository is the organisation GitHub Pages hub: [https://obotx.github.io/](https://obotx.github.io/).
 
+**Start with the table-top arm:** [open-source-diy-robot-arm](https://github.com/obotx/open-source-diy-robot-arm) — drawings, cutting files, assembly notes and control software. Project site: [obotx.github.io/open-source-diy-robot-arm](https://obotx.github.io/open-source-diy-robot-arm/).
 
-</br>
+Company site: [obotx.com](https://obotx.com)  
+Contact: [contact@obotx.com](mailto:contact@obotx.com)
 
-- high precision for all tasks:
+## Projects
 
-https://github.com/obotx/open-source-robotics/assets/168444623/3ff2339c-3a10-447c-8b24-87f068f4d163
+| Repository | What you will find |
+| --- | --- |
+| [open-source-robotics](https://github.com/obotx/open-source-robotics) | Public overview: photographs, videos and links. [Project site](https://obotx.github.io/open-source-robotics/) |
+| [open-source-diy-robot-arm](https://github.com/obotx/open-source-diy-robot-arm) | Open-source DIY robot arm: STEP and DXF files, drawings, assembly, wiring and control software. [Project site](https://obotx.github.io/open-source-diy-robot-arm/) |
+| [3D-printed-robot](https://github.com/obotx/3D-printed-robot) | 3D-printed mobile robot with a tilting arm: STL and STEP files, print list and control software. [Project site](https://obotx.github.io/3D-printed-robot/) |
+| [diy-robot-kit](https://github.com/obotx/diy-robot-kit) | Assembled ObotX mobile manipulator: bill of materials, electrical diagram, firmware and Raspberry Pi software |
+| [mobile-manipulator](https://github.com/obotx/mobile-manipulator) | ROS 2 Jazzy, Gazebo Harmonic and MuJoCo models of the mobile manipulator, including MoveIt |
+| [motion-planning](https://github.com/obotx/motion-planning) | OMPL motion planning in MuJoCo for mobile-manipulator pick and place |
+| [nvidia-isaac-sim-openusd](https://github.com/obotx/nvidia-isaac-sim-openusd) | Pick-and-place simulation of the MORPH-I mobile manipulator on NVIDIA Isaac Sim and OpenUSD |
+| [robot-teleoperation](https://github.com/obotx/robot-teleoperation) | Hand and body tracking for teleoperating a robot arm, with ROS 2 examples |
+| [digital-twinning](https://github.com/obotx/digital-twinning) | Image-to-mesh pipeline for digital twins of objects used in manipulation work |
 
+## Research, labs and robotics education
 
-</br>
+The platform is meant to be opened, measured and changed. Labs and classrooms can use the published arm and the printed robot as physical setups for kinematics, motion planning, teleoperation and pick and place. Simulation work lets a team try the same tasks before a machine is on the bench.
 
-## Full showreel video
+A practical path:
 
-- check out full video with examples:
-[Meet Elon - your personal robot](https://youtu.be/cr1q8plvLYg?si=vdiGiE9ikF4Jr6Cg)
+1. Read this hub and the [open-source robotics overview](https://obotx.github.io/open-source-robotics/).
+2. Build or study the [open-source DIY robot arm](https://github.com/obotx/open-source-diy-robot-arm).
+3. Use [diy-robot-kit](https://github.com/obotx/diy-robot-kit) for the assembled mobile manipulator.
+4. Move to [mobile-manipulator](https://github.com/obotx/mobile-manipulator), [motion-planning](https://github.com/obotx/motion-planning) and [robot-teleoperation](https://github.com/obotx/robot-teleoperation) for simulation, planning and teleoperation.
 
-</br>
+## Site
 
-![comparison](https://github.com/obotx/open-source-robotics/assets/168444623/17c5eddd-0c68-4fce-ade2-c18132797d5d)
+GitHub Pages publishes this repository from the `main` branch root. After a change lands on `main`, [obotx.github.io](https://obotx.github.io/) updates from `index.html`.
 
+The site uses the official ObotX v06 logos and DejaVu Sans. See [licenses/DejaVu-LICENSE.txt](licenses/DejaVu-LICENSE.txt).
 
-"A Six-Axis Industrial robot arm with an 11-13 lbs (5-6 kg) payload capacity that is used for welding and cutting can start anywhere in the region of $9,500 to $10,000."
-https://standardbots.com/blog/how-much-does-a-robot-arm-cost
-</br>Plus up and down movement is needed.
+## Contact
 
-</br>
+ObotX is a startup by Smart Devices P.S.A.
 
-# Help to reduce inequity
+- Website: [https://obotx.com](https://obotx.com)
+- Email: [contact@obotx.com](mailto:contact@obotx.com)
+- GitHub: [https://github.com/obotx](https://github.com/obotx)
 
-- reducing children's work
-- fewer robotic jobs done by humans
-- less inequity
-
-**160 million children are working.** 
-The latest global estimates indicate that the number of children in child labour has risen to 160 million worldwide – an increase of 8.4 million children in the last four years, according to UNICEF and ILO
-
-![girla_working](https://github.com/obotx/open-source-robotics/assets/168444623/be746a09-8798-42ab-a7c6-2ea2503d6184)
-
-
-## We are looking to increase visibility, cooperation and sponsorship
-- we will deliver full plans, easily available parts list, and software
-- free for personal and research usage
-- small fee for commercial manufacturing/usage
-- planning contests for technical teams to deliver the most efficient solution based on patent
-
-![image](https://github.com/user-attachments/assets/89c1c4bb-edea-4f64-ab12-ba245b01488d)
-
-
-## Sponsorship perks (also for promoting the project)
-- huge, lifetime discounts on construction and software
-- dedicated, unique items
-- surprises :)
-- ObotX shares for sponshorship above $100k
-- and others
-
-Are you a corporation and would you like to add your logo here? 
-
-For more information on:
-- what we can propose for sponsorship
-- our plans
-- cooperation options
- 
-please write: <br> openrobotx@gmail.com </br> https://x.com/open_robotx
+Licence terms differ by repository. Read the licence file in the project you intend to use.
